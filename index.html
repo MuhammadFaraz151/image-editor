@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+</head>
+<body>
+    <main>
+        <section class="part1">
+           <label for="file" class="file-btn">📷 Choose Image</label>
+            <input type="file" id="file" hidden>
+            <button id="reset" style="background-color: red;">Reset</button>
+            <button id="Download"  style="background-color: greenyellow;" >Download</button>
+        </section>
+        <section class="part2">
+           <div id="logo">
+             <i class="ri-image-fill" style="font-size: 200px;"></i>
+            <h1>NO Image chosen</h1>
+           </div>
+            <div class="img">
+                <!-- <img src="https://cdn.vectorstock.com/i/1000v/27/88/select-image-vector-10832788.jpg" alt=""> -->
+            </div>
+        </section>
+        <section class="part3">
+            <form id="form">
+            <h1>Filters</h1>
+            <div id="inputs">
+            <label >Brightness</label>
+            <input type="range" min="0" id="brightness" max="100" value="50">
+            <label >Contrast</label>
+            <input type="range" min="0" id="contrast" max="100" value="50">
+             <label >Saturation</label>
+            <input type="range" min="0" id="saturation" max="100" value="50">
+             <label >Blur</label>
+            <input type="range" min="0" id="blur" max="100" value="50">
+             <label >Opacity</label>
+            <input type="range" min="0" id="opacity" max="100" value="50">
+            </div>
+            </form>
+
+        </section>
+    </main>
+
+
+
+
+
+<script src="first.js"></script>    
+</body>
+</html>
